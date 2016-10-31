@@ -1,4 +1,3 @@
-# REST API
 The HTTP server runs at port 2621 by default. (will be configurable soon)
 ## /api/login [POST]
 **Request:**
